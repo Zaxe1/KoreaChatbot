@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>K-Language Bot | Learn Korean Interactive</title>
+    <meta name="description"
+        content="A premium Korean language chat bot to help you practice your Korean skills with tiered difficulty levels.">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Noto+Sans+KR:wght@300;400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div id="app">
+        <header>
+            <div class="logo">
+                <span class="symbol">🇰🇷</span>
+                <h1>K-Chat <span>Bot</span></h1>
+            </div>
+            <div class="level-selector">
+                <button class="level-btn active" data-level="1">Level 1</button>
+                <button class="level-btn" data-level="2">Level 2</button>
+                <button class="level-btn" data-level="3">Level 3</button>
+            </div>
+        </header>
+
+        <main id="chat-container">
+            <div id="topic-selector" class="glass hidden">
+                <div class="topic-bar">
+                    <button class="topic-btn active" data-topic="General">General</button>
+                    <button class="topic-btn" data-topic="Food">Food</button>
+                    <button class="topic-btn" data-topic="Travel">Travel</button>
+                    <button class="topic-btn" data-topic="Music">Music</button>
+                    <button class="topic-btn" data-topic="Technology">Technology</button>
+                    <button class="topic-btn" data-topic="Weather">Weather</button>
+                    <button class="topic-btn" data-topic="Health">Health</button>
+                    <button class="topic-btn" data-topic="History">History</button>
+                    <button class="topic-btn" data-topic="Fashion">Fashion</button>
+                    <button class="topic-btn" data-topic="Science">Science</button>
+                    <button class="topic-btn" data-topic="Sports">Sports</button>
+                    <button class="topic-btn" data-topic="Movies">Movies</button>
+                </div>
+            </div>
+
+            <div id="welcome-screen" class="glass">
+                <h2>Choose Your Level</h2>
+                <div class="level-cards">
+                    <div class="level-card glass" data-level="1">
+                        <h3>Level 1</h3>
+                        <p>Beginner (Greeting & Basics)</p>
+                    </div>
+                    <div class="level-card glass" data-level="2">
+                        <h3>Level 2</h3>
+                        <p>Intermediate (Daily Life)</p>
+                    </div>
+                    <div class="level-card glass" data-level="3">
+                        <h3>Level 3</h3>
+                        <p>Advanced (Complex Topics)</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="chat-messages" class="hidden">
+                <!-- Messages will be injected here -->
+            </div>
+        </main>
+
+        <footer>
+            <div class="input-area glass">
+                <input type="text" id="user-input" placeholder="Type in Korean..." autocomplete="off">
+                <button id="send-btn">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <line x1="22" y1="2" x2="11" y2="13"></line>
+                        <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                    </svg>
+                </button>
+            </div>
+            <div class="attribution">
+                Develop by Aung Zay Phyo
+            </div>
+        </footer>
+    </div>
+    <script type="module" src="{{ url_for('static', filename='main.js') }}"></script>
+</body>
+
+</html>
